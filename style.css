@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  direction: rtl;
+  background: #f9fbff;
+  color: #1f2937;
+}
+
+.hero {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: white;
+  background-image: url(https://th.bing.com/th/id/OIP.76UwzUzORwQ4XBsvWUA_cwHaC5?w=349&h=136&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3);
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 15px;
+  padding: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.menu a {
+  background: white;
+  padding: 15px;
+  text-align: center;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  color: #1e3a8a;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  transform: translateY(-4px);
+  background: #e0e7ff;
+}
+
+.sub-header {
+  background: #1e3a8a;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+}
+
+.back {
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.books-page {
+  padding: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  background-image: url(./adnan.jpeg);
+}
+
+.books-page a {
+  background: rgb(234, 224, 224);
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  color: #1e3a8a;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.07);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #6b7280;
+}
+.wahtsapp {
+  border: yellow 2px solid;
+  background-color: chartreuse;
+}
